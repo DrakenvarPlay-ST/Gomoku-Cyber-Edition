@@ -1,0 +1,77 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_cyber">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:fontFamily="@font/orbitron_bold"
+            android:gravity="center"
+            android:text="SETTINGS"
+            android:textColor="@color/cyber_purple"
+            android:textSize="24sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:gravity="center_vertical"
+            android:text="BOT DIFFICULTY"
+            android:textColor="@color/cyber_text"/>
+
+        <Spinner
+            android:id="@+id/spinnerDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_card"/>
+
+        <Switch
+            android:id="@+id/switchSound"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Sound effects"
+            android:textColor="@color/cyber_text"/>
+
+        <Switch
+            android:id="@+id/switchVibration"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Vibration"
+            android:textColor="@color/cyber_text"/>
+
+        <Switch
+            android:id="@+id/switchAnimations"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Animations"
+            android:textColor="@color/cyber_text"/>
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SAVE SETTINGS"
+            android:textColor="@color/cyber_text"
+            android:background="@drawable/bg_button_primary"
+            android:backgroundTint="@null"/>
+
+        <Button
+            android:id="@+id/btnBackToMenu"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:text="BACK TO MENU"
+            android:textColor="@color/cyber_text_secondary"
+            android:background="@drawable/bg_button_secondary"
+            android:backgroundTint="@null"/>
+
+    </LinearLayout>
+
+</ScrollView>

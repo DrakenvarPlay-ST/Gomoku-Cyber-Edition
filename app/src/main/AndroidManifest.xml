@@ -1,0 +1,64 @@
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Native features permissions -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Gomoku"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Gomoku">
+
+        <!-- Main Menu -->
+        <activity
+            android:name=".ui.MainMenuActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Single Player -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false" />
+
+        <!-- AI Arena -->
+        <activity
+            android:name=".ui.ArenaActivity"
+            android:exported="false" />
+
+        <!-- AI Showcase -->
+        <activity
+            android:name=".ui.ShowcaseActivity"
+            android:exported="false" />
+
+        <!-- Multiplayer -->
+        <activity
+            android:name=".ui.MultiplayerActivity"
+            android:exported="false" />
+
+        <!-- Statistics -->
+        <activity
+            android:name=".ui.StatisticsActivity"
+            android:exported="false" />
+
+        <!-- Settings -->
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+
+        <!-- Gomoku Radio -->
+        <activity
+            android:name=".ui.MusicActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

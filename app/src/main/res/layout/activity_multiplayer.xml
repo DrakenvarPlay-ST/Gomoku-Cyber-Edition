@@ -1,0 +1,62 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_cyber">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:fontFamily="@font/orbitron_bold"
+        android:gravity="center"
+        android:text="MULTIPLAYER"
+        android:textColor="@color/cyber_blue"
+        android:textSize="22sp"/>
+
+    <TextView
+        android:id="@+id/txtMultiplayerStatus"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity="center"
+        android:text="PLAYER X TURN"
+        android:textColor="@color/cyber_text"
+        android:textSize="18sp"/>
+
+    <com.example.gomoku.ui.GameBoardView
+        android:id="@+id/multiplayerBoard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/btnMultiplayerUndo"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="UNDO"
+        android:background="@drawable/bg_button_secondary"
+        android:backgroundTint="@null"
+        android:textColor="@color/cyber_blue"/>
+
+    <Button
+        android:id="@+id/btnMultiplayerNew"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:text="NEW GAME"
+        android:background="@drawable/bg_button_primary"
+        android:backgroundTint="@null"
+        android:textColor="@color/cyber_text"/>
+
+    <Button
+        android:id="@+id/btnBackToMenu"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:text="BACK TO MENU"
+        android:textColor="@color/cyber_text_secondary"
+        android:background="@drawable/bg_button_secondary"
+        android:backgroundTint="@null"/>
+
+</LinearLayout>

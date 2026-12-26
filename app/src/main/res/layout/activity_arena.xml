@@ -1,0 +1,101 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_cyber">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:fontFamily="@font/orbitron_bold"
+        android:gravity="center"
+        android:text="AI ARENA"
+        android:textColor="@color/cyber_purple"
+        android:textSize="25sp"/>
+
+    <TextView
+        android:id="@+id/txtArenaX"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="NEURAL X"
+        android:textColor="@color/cyber_blue"/>
+
+    <TextView
+        android:id="@+id/txtArenaO"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="OVERLORD O"
+        android:textColor="@color/cyber_purple"/>
+
+    <TextView
+        android:id="@+id/txtArenaStatus"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="READY"
+        android:textColor="@color/cyber_text"/>
+
+    <com.example.gomoku.ui.GameBoardView
+        android:id="@+id/arenaBoard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <TextView
+        android:id="@+id/txtArenaStats"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:gravity="center"
+        android:text="X: 0 | O: 0 | DRAW: 0"
+        android:textColor="@color/cyber_text"/>
+
+    <Button
+        android:id="@+id/btnArenaStart"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="START BATTLE"
+        android:textColor="@color/cyber_text"
+        android:background="@drawable/bg_button_primary"
+        android:backgroundTint="@null"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnArenaPause"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="PAUSE"
+            android:background="@drawable/bg_button_secondary"
+            android:backgroundTint="@null"
+            android:textColor="@color/cyber_blue"/>
+
+        <Button
+            android:id="@+id/btnArenaNext"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="NEXT MATCH"
+            android:background="@drawable/bg_button_secondary"
+            android:backgroundTint="@null"
+            android:textColor="@color/cyber_purple"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnBackToMenu"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:text="BACK TO MENU"
+        android:textColor="@color/cyber_text_secondary"
+        android:background="@drawable/bg_button_secondary"
+        android:backgroundTint="@null"/>
+
+</LinearLayout>

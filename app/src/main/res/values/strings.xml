@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">GOMOKU CYBER</string>
+
+    <string name="game_title">GOMOKU</string>
+    <string name="game_subtitle">CYBER ARENA</string>
+
+    <string name="single_player">SINGLE PLAYER</string>
+    <string name="ai_arena">AI ARENA</string>
+    <string name="ai_showcase">AI SHOWCASE</string>
+    <string name="multiplayer">MULTIPLAYER</string>
+
+    <string name="statistics">STATISTICS</string>
+    <string name="settings">SETTINGS</string>
+
+    <string name="new_game">NEW GAME</string>
+    <string name="restart">RESTART</string>
+    <string name="pause">PAUSE</string>
+    <string name="resume">RESUME</string>
+
+    <string name="player_turn">YOUR TURN</string>
+    <string name="bot_turn">BOT THINKING</string>
+    <string name="player_win">YOU WIN!</string>
+    <string name="bot_win">BOT WINS!</string>
+    <string name="draw">DRAW</string>
+
+</resources>

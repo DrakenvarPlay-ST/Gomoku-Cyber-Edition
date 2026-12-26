@@ -1,0 +1,196 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:background="#080B16">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity="center"
+        android:text="GOMOKU RADIO"
+        android:textColor="#E879F9"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.12"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:gravity="center"
+        android:text="HOTLINE MIAMI COLLECTION"
+        android:textColor="#22D3EE"
+        android:textSize="11sp"/>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_music_player"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:gravity="center"
+            android:text="NOW PLAYING"
+            android:textColor="#22D3EE"
+            android:textSize="12sp"/>
+
+        <TextView
+            android:id="@+id/txtMusicArtwork"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:gravity="center"
+            android:text="G"
+            android:textColor="#E879F9"
+            android:textSize="100sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/txtMusicTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="NO TRACK SELECTED"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/txtMusicArtist"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:gravity="center"
+            android:text="HOTLINE MIAMI SOUNDTRACK"
+            android:textColor="#C4B5FD"
+            android:textSize="12sp"/>
+
+        <SeekBar
+            android:id="@+id/seekMusic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:progressTint="#E879F9"
+            android:thumbTint="#22D3EE"
+            android:progressBackgroundTint="#55415F"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="25dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/txtMusicCurrentTime"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="00:00"
+                android:textColor="#C4B5FD"
+                android:textSize="11sp"/>
+
+            <TextView
+                android:id="@+id/txtMusicDuration"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="00:00"
+                android:textColor="#C4B5FD"
+                android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnMusicShuffle"
+                android:layout_width="50dp"
+                android:layout_height="55dp"
+                android:text="SH"
+                android:textSize="10sp"
+                android:textColor="#C4B5FD"
+                android:backgroundTint="#30213F"/>
+
+            <Button
+                android:id="@+id/btnMusicPrevious"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:text="|◀"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#30213F"/>
+
+            <Button
+                android:id="@+id/btnMusicPlay"
+                android:layout_width="75dp"
+                android:layout_height="60dp"
+                android:text="PLAY"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#B946D9"/>
+
+            <Button
+                android:id="@+id/btnMusicNext"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:text="▶|"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#30213F"/>
+
+            <Button
+                android:id="@+id/btnMusicRepeat"
+                android:layout_width="50dp"
+                android:layout_height="55dp"
+                android:text="RP"
+                android:textSize="10sp"
+                android:textColor="#C4B5FD"
+                android:backgroundTint="#30213F"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:gravity="center_vertical"
+            android:text="VOLUME"
+            android:textColor="#22D3EE"
+            android:textSize="11sp"/>
+
+        <SeekBar
+            android:id="@+id/seekMusicVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="70"
+            android:progressTint="#22D3EE"
+            android:thumbTint="#E879F9"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtPlaylistCount"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:gravity="center"
+        android:text="PLAYLIST: 0 TRACKS"
+        android:textColor="#C4B5FD"
+        android:textSize="12sp"/>
+
+    <Button
+        android:id="@+id/btnMusicBack"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="BACK TO MENU"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#30213F"/>
+
+</LinearLayout>
