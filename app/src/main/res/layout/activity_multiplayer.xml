@@ -24,7 +24,7 @@
         android:textColor="@color/cyber_text"
         android:textSize="18sp"/>
 
-    <com.example.gomoku.ui.GameBoardView
+    <com.example.game.ui.GameBoardView
         android:id="@+id/multiplayerBoard"
         android:layout_width="match_parent"
         android:layout_height="0dp"

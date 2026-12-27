@@ -33,7 +33,7 @@
         android:textColor="@color/cyber_text_secondary"
         android:textSize="14sp" />
 
-    <com.example.gomoku.ui.GameBoardView
+    <com.example.game.ui.GameBoardView
         android:id="@+id/gameBoard"
         android:layout_width="match_parent"
         android:layout_height="0dp"
