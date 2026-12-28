@@ -1,4 +1,4 @@
-package com.example.gomoku.game;
+package com.example.game.game;
 
 import com.example.game.game.Board;
 import com.example.game.game.GameEngine;

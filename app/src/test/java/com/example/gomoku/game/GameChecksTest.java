@@ -1,4 +1,4 @@
-package com.example.gomoku.game;
+package com.example.game.game;
 
 import org.junit.Test;
 
