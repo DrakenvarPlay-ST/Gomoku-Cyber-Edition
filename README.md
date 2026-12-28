@@ -1,433 +1,476 @@
 # 🎮 Gomoku Cyber Edition
 
 <p align="center">
-  <strong>Classic strategy. Cyber atmosphere.</strong>
+  <strong>Классическая стратегия. Атмосфера киберпанка.</strong>
 </p>
 
 <p align="center">
-  A modern Android Gomoku experience featuring artificial intelligence,
-  multiple game modes, interactive statistics and a futuristic cyberpunk interface.
+  Современная реализация игры «Пять в ряд» для Android с искусственным интеллектом, несколькими игровыми режимами и футуристическим интерфейсом.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Платформа-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/Tests-26%2F26-success?style=for-the-badge" alt="Tests">
+  <img src="https://img.shields.io/badge/Тесты-26%2F26-success?style=for-the-badge" alt="Пройдено 26 из 26 тестов">
 </p>
 
 ---
 
-## 📱 About the Project
+## 📱 О проекте
 
-**Gomoku Cyber Edition** is an Android application based on the classic Five in a Row strategy board game.
+**Gomoku Cyber Edition** — мобильное приложение для Android, основанное на классической стратегической настольной игре «Пять в ряд».
 
-The project combines traditional Gomoku gameplay with a futuristic neon interface, multiple game modes, AI opponents, player statistics and an integrated music player.
+Проект объединяет классические правила Гомоку, искусственный интеллект, несколько игровых режимов, систему статистики, музыкальный проигрыватель и современный интерфейс в стиле киберпанк.
 
-Players can challenge computer opponents, compete with friends, observe AI battles and explore different tactical approaches.
+Приложение позволяет играть против искусственного интеллекта, соревноваться с другим игроком на одном устройстве, наблюдать за матчами между ботами и изучать различные игровые стратегии.
 
-The application also includes a Game Hub, GitHub API integration, local database storage, background synchronization and image management.
-
----
-
-## ✨ Features
-
-### 🎮 Gameplay
-
-- 🎯 **Single Player** – Challenge AI opponents with adjustable difficulty levels.
-- 🤖 **AI Arena** – Watch AI opponents compete in a series of matches.
-- 🧠 **AI Showcase** – Compare Medium and Expert AI strategies.
-- 👥 **Multiplayer** – Play against another human player on the same device.
-- 🏆 **Win Detection** – Automatically detect winning combinations.
-- ✨ **Winning Line Highlight** – Highlight the winning sequence on the board.
-- ↩️ **Undo System** – Undo previous moves during a match.
-- 🔄 **New Game** – Start a new match at any time.
-- 📊 **Statistics** – Track player victories, bot victories and draws.
-- 📖 **Game Rules** – Access a built-in gameplay guide.
-
-### 📲 Application Features
-
-- ⚙️ Customizable game settings.
-- 📳 Native Android vibration feedback.
-- 📤 Match result sharing.
-- 🎵 Integrated music player.
-- 🎨 Cyberpunk-inspired interface.
-- 🎯 Interactive Game Hub.
-- 💾 Persistent local data storage.
-- 📈 Application lifecycle monitoring.
-
-### 🌐 Online Features
-
-- GitHub REST API integration.
-- Dynamic project catalog.
-- Manual catalog refresh.
-- Favorite project management.
-- Local image attachments.
-- Offline access to cached projects.
-- Automatic background synchronization.
-- Network error handling.
+Дополнительно реализованы взаимодействие с GitHub REST API, локальная база данных, фоновая синхронизация, работа с изображениями и автоматизированное тестирование игровой логики.
 
 ---
 
-## 🎮 Game Modes
+## ✨ Возможности
 
-### Single Player
+### 🎮 Игровой процесс
 
-Challenge an AI opponent and develop your own strategy.
+- 🎯 **Одиночная игра** — противостояние искусственному интеллекту с настраиваемой сложностью.
+- 🤖 **Арена ботов** — проведение серии матчей между ботами.
+- 🧠 **Сравнение стратегий** — наблюдение за игрой ботов среднего и экспертного уровней.
+- 👥 **Игра вдвоём** — локальная игра двух пользователей на одном устройстве.
+- 🏆 **Определение победителя** — автоматическая проверка выигрышных комбинаций.
+- 💡 **Подсветка победной линии** — визуальное выделение выигрышной комбинации.
+- ↩️ **Отмена хода** — возможность вернуться к предыдущему состоянию игрового поля.
+- 🔄 **Новая игра** — запуск новой партии в любое время.
+- 📤 **Поделиться результатом** — отправка результата завершённой партии.
 
-Practice blocking enemy combinations, creating tactical threats and building winning sequences. Increase the difficulty as your skills improve.
+### ⚙️ Возможности приложения
 
-### AI Arena
+- 📊 Система игровой статистики.
+- 🎚️ Настройка сложности искусственного интеллекта.
+- 🔊 Управление звуковыми эффектами.
+- 📳 Управление вибрацией.
+- ✨ Настройка анимаций.
+- 🎵 Встроенный музыкальный проигрыватель Gomoku Radio.
+- 📖 Встроенные правила игры.
+- 🎨 Интерфейс в стиле киберпанк.
+- 💾 Сохранение пользовательских настроек и статистики.
 
-Watch two computer-controlled opponents compete against each other.
+### 🌐 Сетевые возможности
 
-Observe attacking combinations, defensive decisions and tactical patterns throughout a series of matches.
-
-Pause battles, start new matches and follow the results.
-
-### AI Showcase
-
-Compare the behavior of Medium and Expert AI opponents.
-
-Observe how different difficulty levels influence decision-making, offensive pressure and defensive reactions.
-
-### Multiplayer
-
-Challenge another player in a local two-player match.
-
-Take turns on the same device and compete to create the first winning combination.
-
----
-
-## 📸 Screenshots
-
-All screenshots below demonstrate the actual application interface.
-
-### Main Menu & Gameplay
-
-| Main Menu | Single Player Victory | Multiplayer |
-|:---:|:---:|:---:|
-| <img src="screenshots/01_main_menu.png" width="250" alt="Main Menu"> | <img src="screenshots/02_single_player_win.png" width="250" alt="Single Player Victory"> | <img src="screenshots/05_multiplayer.png" width="250" alt="Multiplayer"> |
-
-### Artificial Intelligence
-
-| AI Arena | AI Showcase |
-|:---:|:---:|
-| <img src="screenshots/04_ai_arena.png" width="280" alt="AI Arena"> | <img src="screenshots/03_ai_showcase.png" width="280" alt="AI Showcase"> |
-
-### Statistics, Settings & Rules
-
-| Statistics | Settings | Game Rules |
-|:---:|:---:|:---:|
-| <img src="screenshots/06_statistics.png" width="250" alt="Statistics"> | <img src="screenshots/07_settings.png" width="250" alt="Settings"> | <img src="screenshots/10_game_rules.png" width="250" alt="Game Rules"> |
+- Загрузка проектов через GitHub REST API.
+- Просмотр информации о репозиториях.
+- Сортировка проектов по количеству звёзд.
+- Добавление проектов в избранное.
+- Локальное хранение данных с помощью Room.
+- Прикрепление изображений из галереи.
+- Просмотр сохранённых данных без подключения к интернету.
+- Автоматическая фоновая синхронизация через WorkManager.
+- Обработка сетевых ошибок.
 
 ---
 
-## 🎯 Game Hub
+## 🎮 Игровые режимы
 
-Game Hub is an interactive catalog developed using Kotlin and Jetpack Compose.
+### 👤 Одиночная игра (Single Player)
 
-It provides detailed information about every available game mode and allows players to launch matches directly from the selected card.
+Классическая игра против искусственного интеллекта.
 
-Each game mode includes:
+Игрок может выбрать уровень сложности соперника, развивать стратегическое мышление, учиться блокировать атаки противника и создавать собственные выигрышные комбинации.
 
-- A unique graphical preview.
-- Game mode title.
-- Gameplay description.
-- Player information.
-- Difficulty information.
-- Tactical recommendations.
-- Direct game launch.
-- Free access.
+### 🤖 Арена ботов (AI Arena)
 
-### Game Hub Interface
+Режим автоматического проведения матчей между двумя ботами.
 
-| Game Hub | Single Player Details |
-|:---:|:---:|
-| <img src="screenshots/01-Game-Hub.png" width="280" alt="Game Hub"> | <img src="screenshots/02-Single-Player.png" width="280" alt="Single Player Details"> |
+Пользователь может наблюдать за игровым процессом, отслеживать результаты серии, приостанавливать игру и анализировать решения искусственного интеллекта.
 
-### AI Game Modes
+### 🧠 Сравнение стратегий (AI Showcase)
 
-| AI Arena Details | AI Showcase Details |
-|:---:|:---:|
-| <img src="screenshots/03-AI-Arena.png" width="280" alt="AI Arena Details"> | <img src="screenshots/04-AI-Showcase.png" width="280" alt="AI Showcase Details"> |
+Демонстрационный режим, в котором соревнуются два бота различных уровней сложности:
 
-### Multiplayer Details
+- **MEDIUM** — средний уровень сложности.
+- **EXPERT** — экспертный уровень сложности.
 
-<p align="center">
-  <img src="screenshots/05-Multiplayer.png" width="280" alt="Multiplayer Details">
-</p>
+Режим позволяет наблюдать за координатами ходов, сравнивать стратегии и анализировать атакующие и защитные действия ботов.
+
+### 👥 Игра вдвоём (Multiplayer)
+
+Локальный многопользовательский режим для двух игроков на одном устройстве.
+
+Игроки по очереди ставят свои символы на игровое поле. Первым ходит игрок X.
+
+Подключение к интернету для проведения партии не требуется.
+
+---
+
+## 📸 Скриншоты приложения
+
+Все представленные изображения демонстрируют реальный интерфейс приложения.
+
+### Главное меню и игровой процесс
+
+| Главное меню | Победа над ботом | Игра вдвоём |
+| :---: | :---: | :---: |
+| <img src="screenshots/01_main_menu.png" width="250" alt="Главное меню"> | <img src="screenshots/02_single_player_win.png" width="250" alt="Победа над ботом"> | <img src="screenshots/05_multiplayer.png" width="250" alt="Игра вдвоём"> |
+
+### Искусственный интеллект
+
+| Арена ботов | Сравнение стратегий |
+| :---: | :---: |
+| <img src="screenshots/04_ai_arena.png" width="280" alt="Арена ботов"> | <img src="screenshots/03_ai_showcase.png" width="280" alt="Сравнение стратегий"> |
+
+### Статистика, настройки и правила
+
+| Статистика | Настройки | Правила игры |
+| :---: | :---: | :---: |
+| <img src="screenshots/06_statistics.png" width="250" alt="Статистика"> | <img src="screenshots/07_settings.png" width="250" alt="Настройки"> | <img src="screenshots/10_game_rules.png" width="250" alt="Правила игры"> |
+
+---
+
+## 🎯 Игровой центр (Game Hub)
+
+Игровой центр представляет собой отдельный раздел приложения, предназначенный для знакомства с доступными игровыми режимами.
+
+Интерфейс реализован на языке **Kotlin** с использованием **Jetpack Compose** и **Material 3**.
+
+Каждый игровой режим представлен отдельной интерактивной карточкой.
+
+Карточки содержат:
+
+- Уникальную графическую миниатюру.
+- Название игрового режима.
+- Краткое описание.
+- Информацию об участниках.
+- Информацию об уровне сложности.
+- Тактические рекомендации.
+- Кнопку непосредственного запуска игры.
+
+Все игровые режимы доступны бесплатно.
+
+### Каталог игровых режимов
+
+| Игровой центр | Одиночная игра |
+| :---: | :---: |
+| <img src="screenshots/01-Game-Hub.png" width="280" alt="Игровой центр"> | <img src="screenshots/02-Single-Player.png" width="280" alt="Одиночная игра"> |
+
+### Подробная информация об игровых режимах
+
+| Арена ботов | Сравнение стратегий | Игра вдвоём |
+| :---: | :---: | :---: |
+| <img src="screenshots/03-AI-Arena.png" width="250" alt="Описание арены ботов"> | <img src="screenshots/04-AI-Showcase.png" width="250" alt="Описание сравнения стратегий"> | <img src="screenshots/05-Multiplayer.png" width="250" alt="Описание игры вдвоём"> |
 
 <details>
-<summary>Previous Game Hub Design</summary>
+<summary>📜 Предыдущая версия игрового центра</summary>
+
+В первоначальной версии игрового центра были представлены три игровых режима с текстовыми описаниями.
+
+В обновлённой версии появились иллюстрированные карточки, отдельные экраны игровых режимов, локальная игра вдвоём и каталог проектов GitHub.
 
 <p align="center">
-  <img src="screenshots/09_game_hub.png" width="280" alt="Original Game Hub">
+  <img src="screenshots/09_game_hub.png" width="280" alt="Предыдущая версия игрового центра">
 </p>
-
-The original Game Hub introduced three game modes with text descriptions.
-The updated version adds graphical previews, detailed navigation,
-multiplayer support and GitHub project integration.
 
 </details>
 
 ---
 
-## 🌐 GitHub Projects
+## 🌐 Интеграция с GitHub API
 
-The application integrates the GitHub REST API to provide access to public repositories.
+В приложении реализован раздел для поиска и просмотра публичных репозиториев GitHub, связанных с Gomoku и Android.
 
-Users can explore repositories returned by a search for Gomoku and Android across repository names, descriptions and README files.
+Для получения информации используется GitHub REST API.
 
-### Available Features
+### Возможности раздела
 
-- Dynamic loading of up to 20 repositories per request.
-- Repository names and descriptions.
-- GitHub star counters.
-- Sorting by popularity.
-- Manual data refresh.
-- Favorite repository management.
-- Image attachments.
-- Offline access to previously loaded data.
-- Background synchronization.
+- Загрузка до 20 проектов за один запрос.
+- Отображение названия репозитория.
+- Просмотр подробного описания проекта.
+- Отображение количества звёзд GitHub.
+- Сортировка по популярности.
+- Ручное обновление списка.
+- Добавление проектов в избранное.
+- Удаление проектов из избранного.
+- Фильтрация избранных проектов.
+- Прикрепление локальных изображений.
+- Сохранение полученных данных.
+- Работа с ранее загруженными данными без интернета.
 
-### Project Catalog & Favorites
+Поиск выполняется по названиям, описаниям и файлам README репозиториев. Поэтому среди результатов могут встречаться проекты, в которых Gomoku только упоминается.
 
-| GitHub Projects | Favorite Projects |
-|:---:|:---:|
-| <img src="screenshots/06-Projects.png" width="280" alt="GitHub Projects"> | <img src="screenshots/07-Favorites.png" width="280" alt="Favorite Projects"> |
+### Интерфейс каталога проектов
 
-### API Endpoint
+| Каталог проектов | Избранные проекты |
+| :---: | :---: |
+| <img src="screenshots/06-Projects.png" width="280" alt="Каталог проектов GitHub"> | <img src="screenshots/07-Favorites.png" width="280" alt="Избранные проекты"> |
+
+### Используемый API
 
 ```text
 https://api.github.com/search/repositories
 ```
 
-The application processes JSON responses and stores repository information locally using Room.
+Пример поискового запроса:
+
+```text
+https://api.github.com/search/repositories?q=gomoku+android+in:name,description,readme&sort=stars&order=desc&per_page=20
+```
+
+Полученные данные обрабатываются в формате JSON и сохраняются в локальной базе данных приложения.
 
 ---
 
-## 💾 Local Database
+## 💾 Локальная база данных
 
-Gomoku Cyber Edition uses Android Room to manage structured application data.
+Для хранения информации о проектах используется библиотека **Room**, работающая поверх SQLite.
 
-The database stores repository information, favorite project status and local image paths.
+База данных позволяет сохранять загруженные проекты, пользовательские отметки и информацию о прикреплённых изображениях.
 
-### Database Structure
+### Структура базы данных
 
-| Table | Purpose |
-|---|---|
-| `projects` | Repository information received from GitHub |
-| `marks` | Favorite status and image attachment paths |
+#### Таблица projects
 
-### Stored Information
+| Поле | Назначение |
+| --- | --- |
+| `id` | Уникальный идентификатор репозитория |
+| `title` | Название проекта |
+| `info` | Описание проекта |
+| `stars` | Количество звёзд GitHub |
+| `fetched` | Время последней загрузки данных |
 
-- Repository ID.
-- Repository name.
-- Repository description.
-- GitHub star count.
-- Last update timestamp.
-- Favorite status.
-- Local image path.
+#### Таблица marks
 
-Favorite projects and image attachments remain available after restarting the application.
+| Поле | Назначение |
+| --- | --- |
+| `id` | Идентификатор проекта |
+| `favorite` | Признак добавления в избранное |
+| `photo` | Путь к прикреплённому изображению |
 
-SharedPreferences is also used to store game settings and match statistics.
+### Возможности хранения данных
 
----
+- Сохранение данных между запусками приложения.
+- Восстановление избранных проектов.
+- Сохранение прикреплённых изображений.
+- Локальное кэширование результатов сетевых запросов.
+- Отображение сохранённых данных при отсутствии интернета.
+- Сохранение пользовательских отметок при обновлении каталога.
 
-## 🖼️ Image Management
-
-Users can attach gameplay screenshots and other images to individual projects.
-
-The image management system supports:
-
-- Selecting images from the device gallery.
-- Saving images in internal application storage.
-- Displaying image previews.
-- Replacing attached images.
-- Removing attachments.
-- Restoring images after application restart.
-
-Image files are stored locally, while their paths are saved in the Room database.
-
-Attached images are not uploaded to GitHub.
+Для хранения игровых настроек и статистики используется `SharedPreferences`.
 
 ---
 
-## 🔄 Background Synchronization
+## 🖼️ Работа с изображениями
 
-The application uses Android WorkManager to perform periodic background updates.
+Приложение позволяет прикреплять изображения игровых позиций к выбранным проектам GitHub.
 
-### Synchronization Features
+### Реализованные возможности
 
-- Scheduled repository updates.
-- Configurable background synchronization.
-- Network availability constraints.
-- Automatic retry after temporary network failures.
-- Persistent background scheduling.
-- Room database updates.
-- Background execution logging.
+- Выбор изображения из системной галереи.
+- Создание локальной копии изображения.
+- Отображение предварительного просмотра.
+- Сохранение пути к изображению в базе данных.
+- Замена прикреплённого изображения.
+- Удаление изображения.
+- Восстановление изображения после перезапуска приложения.
 
-### Configuration
+Прикреплённые фотографии сохраняются локально на устройстве пользователя и не отправляются на серверы GitHub.
 
-| Parameter | Value |
-|---|---|
-| Worker | `HubWorker` |
-| Unique work name | `tomoku-refresh` |
-| Update interval | 60 minutes |
-| Network requirement | Connected |
-| Retry policy | Exponential backoff |
-| Existing work policy | KEEP |
-| Logcat tag | `TOMOKU_SYNC` |
+---
 
-Background execution depends on Android system restrictions and network availability.
+## 🔄 Фоновая синхронизация
 
-The synchronization mechanism has been tested during network disconnection, network recovery and after removing the application from the recent apps screen.
+Для автоматического обновления данных используется библиотека **Android WorkManager**.
+
+Фоновая задача получает актуальную информацию о проектах GitHub и обновляет локальную базу данных.
+
+### Параметры фоновой задачи
+
+| Параметр | Значение |
+| --- | --- |
+| Класс фоновой задачи | `HubWorker` |
+| Имя задачи | `tomoku-refresh` |
+| Интервал обновления | 60 минут |
+| Требование к сети | `NetworkType.CONNECTED` |
+| Политика повторных попыток | `EXPONENTIAL` |
+| Начальная задержка повторной попытки | 1 минута |
+| Политика сохранения задачи | `KEEP` |
+| Метка журнала событий | `TOMOKU_SYNC` |
+
+### Возможности синхронизации
+
+- Автоматическое обновление данных.
+- Включение и отключение фонового обновления.
+- Проверка наличия подключения к сети.
+- Повторные попытки при временных сетевых ошибках.
+- Обновление локальной базы Room.
+- Регистрация результатов выполнения в Logcat.
+- Выполнение фоновой работы после закрытия интерфейса приложения.
+
+Фактическое время запуска задачи может изменяться в зависимости от ограничений операционной системы Android.
+
+### Пример успешной синхронизации
+
+```text
+TOMOKU_SYNC: rows=20
+```
+
+Данная запись означает, что фоновая задача получила 20 проектов.
 
 ---
 
 ## 🎵 Gomoku Radio
 
-Gomoku Radio is an integrated music player designed to complement the cyberpunk atmosphere of the application.
+В приложение интегрирован собственный музыкальный проигрыватель.
 
-### Music Player Features
+Gomoku Radio позволяет воспроизводить музыкальные композиции непосредственно внутри приложения.
 
-- Integrated playlist.
-- Play and pause controls.
-- Previous and next track navigation.
-- Playback progress indicator.
-- Volume control.
-- Track information.
-- Custom neon music player interface.
+### Возможности проигрывателя
+
+- Воспроизведение музыки.
+- Приостановка воспроизведения.
+- Переключение между композициями.
+- Переход к предыдущему треку.
+- Переход к следующему треку.
+- Перемотка композиции.
+- Регулировка громкости.
+- Отображение информации о текущей композиции.
+- Оформление в едином стиле приложения.
 
 <p align="center">
-  <img src="screenshots/08_gomoku_radio.png" width="300" alt="Gomoku Radio">
+  <img src="screenshots/08_gomoku_radio.png" width="300" alt="Музыкальный проигрыватель Gomoku Radio">
 </p>
 
 ---
 
-## 🧩 Game Rules
+## 🧩 Правила игры
 
-The objective is to create an uninterrupted line of at least five symbols before your opponent.
+Игра проходит на поле размером **10 × 10 клеток**.
 
-### Basic Rules
+Основная цель — первым составить непрерывную линию из пяти или более одинаковых символов.
 
-- The game is played on a 10 × 10 board.
-- Two players use X and O symbols.
-- Player X makes the first move.
-- Players alternate turns.
-- Only empty cells can be selected.
-- Each turn allows one symbol placement.
+### Основные правила
 
-### Winning Conditions
+1. Первым ходит игрок X.
+2. Игроки выполняют ходы по очереди.
+3. За один ход разрешается поставить один символ.
+4. Устанавливать символ можно только в свободную клетку.
+5. Нельзя выходить за границы игрового поля.
+6. Побеждает игрок, первым собравший пять или более символов подряд.
+7. Если игровое поле заполнено и победитель отсутствует, фиксируется ничья.
+8. После завершения партии дальнейшие ходы блокируются.
 
-Winning combinations can be formed:
+### Выигрышные комбинации
 
-- Horizontally.
-- Vertically.
-- Diagonally from left to right.
-- Diagonally from right to left.
+- По горизонтали.
+- По вертикали.
+- По диагонали слева направо.
+- По диагонали справа налево.
 
-If the entire board is filled without a winning combination, the match ends in a draw.
+После определения победителя выигрышная комбинация автоматически подсвечивается.
 
-### Game Controls
+### Управление
 
-| Control | Description |
-|---|---|
-| `UNDO` | Undo previous moves |
-| `NEW GAME` | Start a new match |
-| `SHARE RESULT` | Share a completed match result |
-| `BACK TO MENU` | Return to the main menu |
-| `PAUSE` | Pause an AI battle |
-| `NEXT MATCH` | Start the next AI match |
-
----
-
-## 🛠️ Technologies
-
-### Development
-
-| Technology | Purpose |
-|---|---|
-| Java | Game engine and application logic |
-| Kotlin | Modern Android development |
-| Android SDK | Native Android functionality |
-| Android Studio | Development environment |
-| Gradle | Build automation |
-| Git | Version control |
-| GitHub | Source code hosting |
-
-### User Interface
-
-| Technology | Purpose |
-|---|---|
-| Jetpack Compose | Declarative user interface |
-| Material 3 | Interface components |
-| XML Layouts | Traditional Android screens |
-| Canvas API | Custom game board rendering |
-
-### Data & Networking
-
-| Technology | Purpose |
-|---|---|
-| Room Database | Persistent local database |
-| SQLite | Local relational storage |
-| SharedPreferences | Settings and statistics |
-| GitHub REST API | External repository data |
-| JSON | Network data processing |
-| LiveData | Database observation |
-| Kotlin Coroutines | Asynchronous operations |
-| WorkManager | Background synchronization |
-
-### Multimedia & Testing
-
-| Technology | Purpose |
-|---|---|
-| AndroidX Media3 | Media playback |
-| ExoPlayer | Audio player implementation |
-| JUnit 4 | Automated unit testing |
-| Logcat | Application diagnostics |
+| Кнопка | Назначение |
+| --- | --- |
+| `UNDO` | Отмена предыдущих ходов |
+| `NEW GAME` | Начало новой партии |
+| `SHARE RESULT` | Отправка результата игры |
+| `BACK TO MENU` | Возвращение в главное меню |
+| `PAUSE` | Приостановка матча |
+| `NEXT MATCH` | Переход к следующему матчу |
+| `START GAME` | Запуск выбранного игрового режима |
 
 ---
 
-## 🧪 Automated Testing
+## 🛠️ Используемые технологии
 
-The project includes 26 automated unit tests covering the core game mechanics.
+### Основные технологии
 
-### Test Coverage
+| Технология | Назначение |
+| --- | --- |
+| Java | Игровая логика и основные механики |
+| Kotlin | Разработка современных компонентов приложения |
+| Android SDK | Разработка мобильного приложения |
+| Android Studio | Среда разработки |
+| Gradle | Автоматизация сборки проекта |
+| Git | Система контроля версий |
+| GitHub | Хранение исходного кода и документации |
 
-- Board initialization.
-- Valid and invalid moves.
-- Occupied cell validation.
-- Board boundary validation.
-- Player turn management.
-- Move history.
-- Horizontal win detection.
-- Vertical win detection.
-- Diagonal win detection.
-- Invalid winning combinations.
-- Draw detection.
-- Undo operations.
-- Game reset.
-- Game state management.
-- Move restrictions after victory.
+### Пользовательский интерфейс
 
-### Test Results
+| Технология | Назначение |
+| --- | --- |
+| Jetpack Compose | Декларативная разработка интерфейса |
+| Material 3 | Компоненты пользовательского интерфейса |
+| XML | Разметка экранов приложения |
+| Canvas API | Программная отрисовка игрового поля |
 
-| Metric | Result |
-|---|---:|
-| Total tests | 26 |
-| Passed | 26 |
-| Failed | 0 |
-| Skipped | 0 |
-| Test run duration | 1.123 s |
-| Success rate | **100%** |
+### Работа с данными и сетью
 
-The recorded Gradle test run successfully passed all 26 unit tests.
+| Технология | Назначение |
+| --- | --- |
+| Room | Работа с локальной базой данных |
+| SQLite | Хранение структурированных данных |
+| SharedPreferences | Сохранение настроек и статистики |
+| GitHub REST API | Получение информации о репозиториях |
+| JSON | Формат обмена данными |
+| LiveData | Наблюдение за изменениями данных |
+| Kotlin Coroutines | Асинхронное выполнение операций |
+| WorkManager | Выполнение фоновых задач |
 
-### Run Tests
+### Мультимедиа и тестирование
+
+| Технология | Назначение |
+| --- | --- |
+| AndroidX Media3 | Работа с мультимедийным содержимым |
+| ExoPlayer | Воспроизведение аудиофайлов |
+| JUnit 4 | Автоматизированное модульное тестирование |
+| Logcat | Мониторинг и диагностика приложения |
+
+---
+
+## 🧪 Автоматизированное тестирование
+
+Для проверки корректности игровой логики реализован набор автоматизированных модульных тестов с использованием **JUnit 4**.
+
+### Проверяемая функциональность
+
+- Инициализация игрового поля.
+- Начальное состояние игры.
+- Корректность выполнения ходов.
+- Проверка отрицательных координат.
+- Проверка выхода за границы поля.
+- Обработка недопустимых значений.
+- Запрет повторного размещения символа в занятой клетке.
+- Проверка очерёдности ходов.
+- Сохранение истории ходов.
+- Определение победы по горизонтали.
+- Определение победы по вертикали.
+- Определение победы по обеим диагоналям.
+- Проверка комбинаций с разрывами.
+- Определение ничьей.
+- Отмена предыдущих ходов.
+- Сброс игрового поля.
+- Блокировка ходов после завершения партии.
+
+### Результаты тестирования
+
+По результатам выполненного запуска `GameChecksTest` получены следующие показатели.
+
+| Показатель | Результат |
+| --- | ---: |
+| Общее количество тестов | 26 |
+| Успешно пройдено | 26 |
+| Неудачных тестов | 0 |
+| Пропущено | 0 |
+| Продолжительность | 1,123 с |
+| Доля успешных тестов | 100 % |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Тесты-26%20из%2026-brightgreen?style=for-the-badge" alt="26 из 26 тестов">
+  <img src="https://img.shields.io/badge/Успешность-100%25-brightgreen?style=for-the-badge" alt="100 процентов успешных тестов">
+</p>
+
+### Запуск тестов
 
 #### Windows
 
@@ -435,88 +478,99 @@ The recorded Gradle test run successfully passed all 26 unit tests.
 .\gradlew.bat :app:testDebugUnitTest --tests "com.example.game.game.GameChecksTest"
 ```
 
-#### Linux / macOS
+#### Linux и macOS
 
 ```bash
 ./gradlew :app:testDebugUnitTest --tests "com.example.game.game.GameChecksTest"
 ```
 
-### Test Report
+### Отчёт о тестировании
 
-The generated HTML test report is available after running the tests.
+После выполнения тестов Gradle формирует HTML-отчёт.
 
 ```text
 app/build/reports/tests/testDebugUnitTest/index.html
 ```
 
+Для открытия отчёта через PowerShell выполните команду:
+
+```powershell
+Start-Process ".\app\build\reports\tests\testDebugUnitTest\index.html"
+```
+
 ---
 
-## 📊 Application Lifecycle Monitoring
+## 📋 Мониторинг жизненного цикла приложения
 
-Application lifecycle monitoring is implemented using Android ActivityLifecycleCallbacks.
+В приложении реализовано отслеживание жизненного цикла экранов с помощью `ActivityLifecycleCallbacks`.
 
-The following lifecycle events are tracked:
+### Отслеживаемые события
 
-- `onCreate()`
-- `onStart()`
-- `onResume()`
-- `onPause()`
-- `onStop()`
-- `onDestroy()`
-- `onSaveInstanceState()`
+| Метод | Назначение |
+| --- | --- |
+| `onCreate()` | Создание экрана |
+| `onStart()` | Появление экрана |
+| `onResume()` | Переход в активное состояние |
+| `onPause()` | Приостановка взаимодействия |
+| `onStop()` | Прекращение видимости экрана |
+| `onDestroy()` | Уничтожение экземпляра экрана |
+| `onSaveInstanceState()` | Сохранение текущего состояния |
 
-### Logcat Filters
+### Диагностика через Logcat
 
-Application lifecycle events:
+Для просмотра событий в Android Studio используются следующие фильтры.
+
+#### Жизненный цикл приложения
 
 ```text
 tag:TOMOKU_LIFE
 ```
 
-Background synchronization:
+#### Фоновая синхронизация
 
 ```text
 tag:TOMOKU_SYNC
 ```
 
-Performance monitoring:
+#### Мониторинг производительности
 
 ```text
 tag:GOMOKU_PERFORMANCE
 ```
 
-These logs help analyze screen navigation, application behavior, configuration changes and background task execution.
+Журнал событий позволяет отслеживать переходы между экранами, поворот устройства, сохранение состояния и выполнение фоновых операций.
 
 ---
 
-## 🎨 Design
+## 🎨 Дизайн приложения
 
-Gomoku Cyber Edition features a futuristic dark interface inspired by cyberpunk aesthetics.
+Gomoku Cyber Edition выполнена в футуристическом стиле, вдохновлённом эстетикой киберпанка.
 
-The visual design includes:
+### Особенности оформления
 
-- Dark backgrounds.
-- Neon cyan and purple accents.
-- Gradient buttons.
-- Custom game board rendering.
-- Animated interface elements.
-- Minimalist futuristic typography.
-- Interactive game mode cards.
-- Consistent visual styling.
+- Тёмная цветовая тема.
+- Неоновые голубые и фиолетовые акценты.
+- Градиентные кнопки.
+- Анимированные элементы интерфейса.
+- Программная отрисовка игрового поля.
+- Подсветка выигрышных комбинаций.
+- Скруглённые карточки игровых режимов.
+- Минималистичная футуристическая типографика.
+- Единый визуальный стиль экранов приложения.
 
-### Color Palette
+### Основная цветовая палитра
 
-| Color | HEX | Usage |
-|---|---|---|
-| Cyber Cyan | `#22D3EE` | Primary accents |
-| Cyber Violet | `#B098FF` | Secondary accents |
-| Deep Space | `#080B16` | Background |
-| Dark Navy | `#111D35` | Cards |
-| White | `#FFFFFF` | Main text |
+| Цвет | HEX | Применение |
+| --- | --- | --- |
+| Бирюзовый | `#22D3EE` | Основные акценты |
+| Фиолетовый | `#B098FF` | Дополнительные акценты |
+| Тёмно-синий | `#080B16` | Основной фон |
+| Синий | `#111D35` | Карточки интерфейса |
+| Белый | `#FFFFFF` | Основной текст |
 
 ---
 
-## 📂 Project Structure
+## 📂 Структура проекта
 
 ```text
 Gomoku-Cyber-Edition/
@@ -572,47 +626,67 @@ Gomoku-Cyber-Edition/
 └── settings.gradle.kts
 ```
 
+### Назначение основных пакетов
+
+| Пакет | Назначение |
+| --- | --- |
+| `ai` | Алгоритмы искусственного интеллекта |
+| `game` | Игровая логика и обработка ходов |
+| `labs` | Работа с данными, жизненным циклом и синхронизацией |
+| `nativefeatures` | Системные возможности Android |
+| `performance` | Мониторинг производительности |
+| `storage` | Хранение настроек и статистики |
+| `ui` | Пользовательский интерфейс |
+| `res` | Графические ресурсы, шрифты и разметка |
+| `test` | Модульные тесты |
+| `androidTest` | Инструментальные тесты |
+| `screenshots` | Скриншоты приложения |
+
 ---
 
-## 🚀 Installation
+## 🚀 Установка и запуск
 
-### 1. Clone the Repository
+### 1. Клонирование репозитория
 
 ```bash
 git clone https://github.com/DrakenvarPlay-ST/Gomoku-Cyber-Edition.git
 ```
 
-### 2. Open the Project
+### 2. Переход в каталог проекта
 
-Open the cloned repository in Android Studio.
+```bash
+cd Gomoku-Cyber-Edition
+```
 
-### 3. Synchronize Gradle
+### 3. Открытие проекта
 
-Wait for Android Studio to download the required dependencies and complete Gradle synchronization.
+1. Запустите Android Studio.
+2. Выберите пункт **Open**.
+3. Укажите каталог проекта.
+4. Дождитесь завершения синхронизации Gradle.
+5. Подключите Android-устройство или запустите эмулятор.
+6. Выберите конфигурацию `app`.
+7. Нажмите кнопку **Run**.
 
-### 4. Select a Device
+---
 
-Connect a physical Android device or start an Android emulator.
+## 🔨 Сборка APK
 
-### 5. Run the Application
+Для создания отладочной версии приложения выполните команду в корневом каталоге проекта.
 
-Select the `app` configuration and press the Run button.
-
-### Build Debug APK
-
-#### Windows
+### Windows
 
 ```powershell
 .\gradlew.bat :app:assembleDebug
 ```
 
-#### Linux / macOS
+### Linux и macOS
 
 ```bash
 ./gradlew :app:assembleDebug
 ```
 
-The generated APK can be found in:
+После успешной сборки APK-файл будет находиться в следующем каталоге:
 
 ```text
 app/build/outputs/apk/debug/app-debug.apk
@@ -620,18 +694,25 @@ app/build/outputs/apk/debug/app-debug.apk
 
 ---
 
-## 📦 Download
+## 📦 Скачать приложение
 
-APK builds will be published in the [GitHub Releases](https://github.com/DrakenvarPlay-ST/Gomoku-Cyber-Edition/releases) section when available.
+Готовые APK-файлы будут доступны в разделе релизов GitHub по мере публикации новых версий приложения.
+
+<p align="center">
+  <a href="https://github.com/DrakenvarPlay-ST/Gomoku-Cyber-Edition/releases">
+    <img src="https://img.shields.io/badge/GitHub-Релизы-181717?style=for-the-badge&logo=github&logoColor=white" alt="Релизы GitHub">
+  </a>
+</p>
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 Разработчик
 
-**DrakenvarPlay-ST**
+### DrakenvarPlay-ST
 
-- [GitHub Profile](https://github.com/DrakenvarPlay-ST)
-- [Project Repository](https://github.com/DrakenvarPlay-ST/Gomoku-Cyber-Edition)
+- [Профиль разработчика на GitHub](https://github.com/DrakenvarPlay-ST)
+- [Репозиторий проекта](https://github.com/DrakenvarPlay-ST/Gomoku-Cyber-Edition)
+- [Релизы приложения](https://github.com/DrakenvarPlay-ST/Gomoku-Cyber-Edition/releases)
 
 ---
 
@@ -640,9 +721,9 @@ APK builds will be published in the [GitHub Releases](https://github.com/Drakenv
 </p>
 
 <p align="center">
-  <em>Classic strategy. Cyber atmosphere.</em>
+  <em>Классическая стратегия. Атмосфера киберпанка.</em>
 </p>
 
 <p align="center">
-  ⭐ If you enjoy this project, consider giving it a star!
+  ⭐ Если вам понравился проект, поддержите его звездой на GitHub!
 </p>
